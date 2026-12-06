@@ -101,8 +101,8 @@ class _OnboardingScreenState extends ConsumerState<OnboardingScreen> {
             _Step(
               icon: Icons.checklist,
               title: 'Your top 3 symptoms',
-              subtitle: 'These appear on every check-in so rating takes a '
-                  'couple of taps. You can change them any time.',
+              subtitle: 'Shown at every check-in for quick rating. '
+                  'Change them anytime.',
               body: [
                 Wrap(
                   spacing: 8,
@@ -127,10 +127,8 @@ class _OnboardingScreenState extends ConsumerState<OnboardingScreen> {
             _Step(
               icon: Icons.notifications_none,
               title: 'Gentle check-in reminders',
-              subtitle: 'After you log an event, we remind you to rate how '
-                  'you feel at about 1 hour, 6 hours, 1 day, then daily until '
-                  'you\'re back to normal. The text is neutral and hidden on '
-                  'the lock screen.',
+              subtitle: 'After each event, discreet nudges to rate how you '
+                  'feel until you recover.',
               body: const [],
               primary: 'Turn on reminders',
               onPrimary: () async {
@@ -168,7 +166,7 @@ class _OnboardingScreenState extends ConsumerState<OnboardingScreen> {
                       SwitchListTile(
                         contentPadding: EdgeInsets.zero,
                         title: const Text('Hide in recent apps'),
-                        subtitle: const Text('Blocks screenshots too'),
+                        subtitle: const Text('Hides app previews and blocks screenshots'),
                         value: s.secureScreen,
                         onChanged: (v) =>
                             ctl.update((x) => x.copyWith(secureScreen: v)),

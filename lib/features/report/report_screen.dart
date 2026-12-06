@@ -32,7 +32,7 @@ class _ReportScreenState extends ConsumerState<ReportScreen> {
     final d = DateTime.now();
     String two(int n) => n.toString().padLeft(2, '0');
     // Neutral name: it may show up in Downloads or a chat.
-    return 'symptom-report-${d.year}-${two(d.month)}-${two(d.day)}.pdf';
+    return 'summary-report-${d.year}-${two(d.month)}-${two(d.day)}.pdf';
   }
 
   Future<void> _generate() async {
@@ -97,15 +97,15 @@ class _ReportScreenState extends ConsumerState<ReportScreen> {
     final episodes = ref.watch(allEpisodesProvider).value ?? const [];
 
     return Scaffold(
-      appBar: AppBar(title: const Text('Doctor report')),
+      appBar: AppBar(title: const Text('Summary report')),
       body: ListView(
         padding: const EdgeInsets.symmetric(vertical: 8),
         children: [
           Padding(
             padding: const EdgeInsets.symmetric(horizontal: 16),
             child: Text(
-              'A PDF summary of your logs to bring to an appointment. It is '
-              'created on this phone; you choose where it goes.',
+              'A PDF of your logs for appointments. Made on this phone; '
+              'you choose where it goes.',
               style: theme.textTheme.bodyMedium,
             ),
           ),
@@ -149,7 +149,7 @@ class _ReportScreenState extends ConsumerState<ReportScreen> {
                 inputFormatters: [FilteringTextInputFormatter.digitsOnly],
                 decoration: const InputDecoration(
                   labelText: 'Days missed last month',
-                  helperText: 'Work or study days missed because of symptoms',
+                  helperText: 'Work or study days lost to symptoms',
                   border: OutlineInputBorder(),
                 ),
                 onChanged: (_) => setState(() => _pdf = null),

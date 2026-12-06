@@ -55,15 +55,14 @@ class TodayScreen extends ConsumerWidget {
           _InfoCard(
             icon: Icons.description_outlined,
             title: 'Prepare for a doctor visit',
-            subtitle: 'Create a PDF report from your logs',
+            subtitle: 'Get a summary report of your logs',
             onTap: () => context.push('/report'),
           ),
           const _InfoCard(
             icon: Icons.lightbulb_outline,
             title: "You're not imagining this",
-            subtitle:
-                'POIS is listed by the NIH as a rare disease. Tracking your '
-                'episodes helps you and your doctor see the pattern.',
+            subtitle: 'The NIH lists POIS as a rare disease. Tracking '
+                'reveals your pattern.',
           ),
         ],
       ),
