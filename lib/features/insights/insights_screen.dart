@@ -104,7 +104,7 @@ class InsightsScreen extends ConsumerWidget {
         FilledButton.tonalIcon(
           onPressed: () => context.push('/report'),
           icon: const Icon(Icons.description_outlined),
-          label: const Text('Create a doctor report'),
+          label: const Text('Get a summary report'),
         ),
         const SizedBox(height: 8),
         Text(

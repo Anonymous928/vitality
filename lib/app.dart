@@ -7,6 +7,7 @@ import 'core/theme.dart';
 import 'data/providers.dart';
 import 'features/calendar/calendar_screen.dart';
 import 'features/checkin/check_in_screen.dart';
+import 'features/coming_soon/coming_soon.dart';
 import 'features/episodes/episode_screens.dart';
 import 'features/insights/insights_screen.dart';
 import 'features/learn/community_screen.dart';
@@ -70,6 +71,20 @@ final routerProvider = Provider<GoRouter>((ref) {
               GoRoute(path: '/learn', builder: (_, _) => const LearnScreen()),
             ],
           ),
+          // Placeholder tab (AppShell.chatIndex) until Chat Room is built.
+          StatefulShellBranch(
+            routes: [
+              GoRoute(
+                path: '/chat',
+                builder: (context, _) => ComingSoonView(
+                  featureTitle: UpcomingFeature.chatRoom.title,
+                  description: UpcomingFeature.chatRoom.description,
+                  icon: UpcomingFeature.chatRoom.icon,
+                  onBack: () => AppShell.returnToPreviousTab(context),
+                ),
+              ),
+            ],
+          ),
         ],
       ),
       GoRoute(
@@ -95,6 +110,14 @@ final routerProvider = Provider<GoRouter>((ref) {
       GoRoute(path: '/treatments', builder: (_, _) => const TreatmentsScreen()),
       GoRoute(path: '/self-check', builder: (_, _) => const SelfCheckScreen()),
       GoRoute(path: '/report', builder: (_, _) => const ReportScreen()),
+      GoRoute(
+        path: '/coming-soon/:feature',
+        builder: (_, state) => ComingSoonScreen(
+          feature: UpcomingFeature.values.byName(
+            state.pathParameters['feature']!,
+          ),
+        ),
+      ),
       // Reachable from onboarding, so the redirect above lets it through.
       GoRoute(path: '/privacy', builder: (_, _) => const PrivacyPolicyScreen()),
     ],

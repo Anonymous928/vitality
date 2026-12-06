@@ -76,13 +76,14 @@ flutter:
   # the material Icons class.
   uses-material-design: true
 
-  # Embedded in the doctor-report PDF only; the UI uses the system font.
   assets:
+    # Embedded in the summary-report PDF only; the UI uses the system font.
     - assets/fonts/Roboto-Regular.ttf
     - assets/fonts/Roboto-Bold.ttf
     - assets/fonts/LICENSE-Roboto.txt
     - assets/content/evidence.json
     - assets/legal/privacy_policy.md
+    - assets/images/vitalite_logo.png
 
   # To add assets to your application, add an assets section, like this:
   # assets:

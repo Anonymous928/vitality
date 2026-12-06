@@ -5,3 +5,6 @@
 const appName = 'Vitalité';
 
 const supportEmail = 'optimisticailabs@gmail.com';
+
+/// Header mark. Opaque background, so show it via BrandLogo (framed tile).
+const logoAsset = 'assets/images/vitalite_logo.png';

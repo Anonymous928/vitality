@@ -64,7 +64,7 @@ class SettingsScreen extends ConsumerWidget {
           ),
           SwitchListTile(
             title: const Text('Wallpaper colours'),
-            subtitle: const Text('Use Android dynamic colour'),
+            subtitle: const Text('Match app colours to your wallpaper'),
             value: s.dynamicColor,
             onChanged: (v) => ctl.update((x) => x.copyWith(dynamicColor: v)),
           ),
@@ -85,15 +85,15 @@ class SettingsScreen extends ConsumerWidget {
           ),
           ListTile(
             leading: const Icon(Icons.description_outlined),
-            title: const Text('Doctor report'),
-            subtitle: const Text('Create a PDF for an appointment'),
+            title: const Text('Summary report'),
+            subtitle: const Text('A PDF of your logs for appointments'),
             trailing: const Icon(Icons.chevron_right),
             onTap: () => context.push('/report'),
           ),
           ListTile(
             leading: const Icon(Icons.file_download_outlined),
             title: const Text('Export data'),
-            subtitle: const Text('All your logs as a JSON file'),
+            subtitle: const Text('Save a full copy of your logs'),
             onTap: () => _export(context, ref),
           ),
           header('Check-ins'),
@@ -111,10 +111,7 @@ class SettingsScreen extends ConsumerWidget {
           ),
           ListTile(
             title: const Text('Reminders not arriving?'),
-            subtitle: const Text(
-              'Some phones stop reminders to save battery. Allow this app '
-              'to run in the background.',
-            ),
+            subtitle: const Text('Turn off battery limits for this app'),
             trailing: const Icon(Icons.battery_saver_outlined),
             onTap: NativeBridge.openBatterySettings,
           ),
@@ -139,9 +136,7 @@ class SettingsScreen extends ConsumerWidget {
           ),
           SwitchListTile(
             title: const Text('Hide in recent apps'),
-            subtitle: const Text(
-              'Blocks screenshots and hides content in the app switcher',
-            ),
+            subtitle: const Text('Hides app previews and blocks screenshots'),
             value: s.secureScreen,
             onChanged: (v) => ctl.update((x) => x.copyWith(secureScreen: v)),
           ),
@@ -160,16 +155,13 @@ class SettingsScreen extends ConsumerWidget {
               'Delete all data',
               style: TextStyle(color: theme.colorScheme.error),
             ),
-            subtitle: const Text('Permanently erase everything in this app'),
+            subtitle: const Text('Permanently erase everything in the app'),
             onTap: () => _deleteAll(context, ref),
           ),
           const ListTile(
             leading: Icon(Icons.wifi_off),
             title: Text('No internet access'),
-            subtitle: Text(
-              'This app has no network permission. Your data stays on '
-              'this phone unless you export it.',
-            ),
+            subtitle: Text('Your data stays on this phone'),
           ),
           header('About'),
           ListTile(

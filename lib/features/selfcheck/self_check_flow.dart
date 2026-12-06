@@ -344,7 +344,7 @@ class SelfCheckResult extends StatelessWidget {
         Text(
           'Only a clinician can diagnose POIS. Logging your episodes will give '
           'you and your doctor a much clearer picture, and you can include '
-          'this checklist in your doctor report.',
+          'this checklist in your summary report.',
           style: theme.textTheme.bodyMedium
               ?.copyWith(color: theme.colorScheme.onSurfaceVariant),
         ),

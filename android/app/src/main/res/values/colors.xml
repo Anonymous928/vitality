@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="ic_launcher_background">#FF17323F</color>
+    <!-- White behind the logo mark; tool/render_icons.py assumes it. -->
+    <color name="ic_launcher_background">#FFFFFFFF</color>
     <!-- Matches the app's dark surface so launch has no white flash. -->
     <color name="splash_background">#FF111418</color>
 </resources>

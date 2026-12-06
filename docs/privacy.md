@@ -9,7 +9,7 @@ Vitalité is a private journal for tracking post-orgasmic illness syndrome (POIS
 - Vitalité has no internet permission. It cannot send anything you log anywhere.
 - There are no accounts, no ads, no analytics and no tracking.
 - Your journal is stored encrypted on your phone.
-- Only you decide if anything leaves your phone, for example by sharing a doctor report or exporting your data.
+- Only you decide if anything leaves your phone, for example by sharing a summary report or exporting your data.
 
 ## What you enter and where it is stored
 
@@ -31,7 +31,7 @@ This is health information, including information about sexual activity, so we t
 
 Only when you choose to send it, and only to where you choose:
 
-- **Doctor report:** when you create a report, the PDF is made on your phone. You can then share it with an app you pick (for example email or a messaging app) or save it to a folder you choose.
+- **Summary report:** when you create a report, the PDF is made on your phone. You can then share it with an app you pick (for example email or a messaging app) or save it to a folder you choose.
 - **Export:** you can export all of your data as a file. **This file is not encrypted.** Anyone who can open it can read it, so store it somewhere private.
 - **Links:** community links, sources and support links open in your browser or another app. Those services have their own privacy policies.
 
